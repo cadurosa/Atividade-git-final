@@ -1,0 +1,8 @@
+Equipe do projeto do aplicativo de tracking de filmes e séries
+
+Product Owner: Gabriela
+UX/UI: Luis Felipe
+DEV Frontend: Carlos Eduardo
+DEV Backend: João 
+Analista de QA: Emanuele
+Analista de dados: Luana
