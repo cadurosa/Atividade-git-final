@@ -1,0 +1,20 @@
+Requisitos para o Aplicativo de Tracking de Filmes e Séries:
+
+
+O sistema deverá permitir o Cadastro/login do usuário;
+O sistema deverá possuir ampla base de dados de filmes e séries do interesse público;
+O sistema deverá permitir buscar filmes e séries catalogados;
+O sistema deverá permitir ver onde os filmes e séries estão disponíveis para assistir;
+O sistema deverá disponibilizar breve resumo sem spoilers sobre o que se trata a obra contendo tempo de duração, data de lançamento, atores, diretor;
+O sistema deverá permitir adicionar Filmes e Séries como "assistido";
+O sistema deverá fornecer filtro de busca (gênero, ator, diretor, etc);
+O sistema deverá possuir restrição de conteúdo exibido para menores de idade;
+O sistema deverá possuir lembrete de novos filmes, séries e episódios lançados;
+O sistema deverá permitir selecionar preferências de gêneros de filmes/séries para gerar sugestões do que assistir;
+O sistema deverá disponibilizar listas de descobrimento com base no conteúdo consumido pelo usuário;
+O sistema deverá permitir elencar e exibir filmes e séries "favoritos" no perfil do usuário;
+O sistema deverá permitir dar nota nos filmes e séries assistidos;
+O sistema deverá permitir escrever resenha do que foi assistido;
+O sistema deverá permitir curtir a resenha dos outros usuários;
+O sistema deverá permitir comentar nas resenhas dos outros usuários;
+O sistema deverá possuir a proteção do usuário quanto a spoilers de outras resenhas.
