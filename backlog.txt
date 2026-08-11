@@ -1,0 +1,12 @@
+Backlog de tarefas que podem ser realizadas no projeto do Aplicativo de Tracking de FIlmes e Séries:
+
+Criar tela de login;
+Criar tela de cadastro de novos usuários;
+Criar tela inicial do aplicativo;
+Implementar banco de dados;
+Criar tela de busca;
+Criar tela do resultado de busca;
+Criar tela da obra selecionada na busca;
+Criar opção de marcar filmes como assistidos/favoritos;
+Criar tela do perfil do usuário;
+Realizar testes de funcionalidades do sistema.
